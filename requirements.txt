@@ -1,0 +1,5 @@
+speech-recognition==3.10.1
+pyttsx3==2.90
+numpy==1.24.3
+sounddevice==0.4.6
+requests==2.31.0
